@@ -1,0 +1,28 @@
+h5{
+    color:rgb(70, 70, 139) ;
+}
+p{
+    color: rgb(53, 53, 86);
+}
+.carousel-item {
+  padding: 20px 0;
+}
+
+.carousel .card {
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+.carousel img {
+  max-height: 350px;
+  object-fit: cover;
+}
+
+.carousel h3 {
+  font-weight: 600;
+}
+
+.carousel p {
+  font-size: 16px;
+  color: #555;
+}

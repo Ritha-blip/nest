@@ -1,0 +1,59 @@
+.contact-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px;
+  color: #334155; /* Dark grey-blue */
+  max-width: 1200px;
+  margin: auto;
+}
+
+h2 {
+  color: #1e293b;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+h3 {
+  color: #1e293b;
+  font-size: 1.25rem;
+  margin-bottom: 15px;
+}
+
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.corporate-office, .enquiries {
+  flex: 1;
+}
+
+.divider {
+  border: 0;
+  border-top: 1px solid #e2e8f0;
+  margin: 40px 0;
+}
+
+.centers-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns like the image */
+  gap: 30px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.center-item p {
+  margin-bottom: 10px;
+}
+
+
+@media (max-width: 768px) {
+  .top-section, .centers-grid {
+    grid-template-columns: 1fr;
+    display: block;
+  }
+  .center-item {
+    margin-bottom: 30px;
+  }
+}

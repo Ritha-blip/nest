@@ -1,0 +1,11 @@
+
+ .carousel-item img {
+    height: 400px; 
+    object-fit: cover;
+    }
+img {
+  height: 300px;
+}
+h5{
+  color: rgb(0, 55, 255);
+}
